@@ -1,0 +1,18 @@
+Cleanup failed: SyntaxError: Unexpected token '<', "
+<!DOCTYPE "... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at APIResponse.json (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright-core/lib/coreBundle.js:57934:21)
+    at Object.authenticatedShopPage [as fn] (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/fixtures/authenticatedShopPage.ts:62:7)
+    at /Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:212:9
+    at Fixture._teardownInternal (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:251:7)
+    at /Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:1154:11
+    at TimeoutManager.withRunnable (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:425:14)
+    at TestInfoImpl._runWithTimeout (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:1152:7)
+    at TestInfoImpl._runAsStep (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:1143:7)
+    at Fixture.teardown (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:231:11)
+    at FixtureRunner.teardownScope (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:298:9)
+    at /Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:1685:9
+    at TestInfoImpl._runAsStep (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:1143:7)
+    at WorkerMain._runTest (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:1670:5)
+    at WorkerMain.runTestGroup (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/worker/workerProcessEntry.js:1528:9)
+    at process.<anonymous> (/Users/tijanalazarova/Desktop/tijana-lazarova-final-task/tijana-lazarova-final-task/node_modules/playwright/lib/common/index.js:1990:25)

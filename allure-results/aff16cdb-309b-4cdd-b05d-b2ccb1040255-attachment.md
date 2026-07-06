@@ -1,0 +1,1251 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: finalTask.spec.ts >> TC-SHOP-001 — Happy path: full shopping flow (register -> browse -> checkout)
+- Location: tests/finalTask.spec.ts:26:5
+
+# Error details
+
+```
+Error: toContainText can be only used with Locator object, was called with undefined
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - heading "IntegrityError at /signup" [level=1] [ref=e3]
+    - generic [ref=e4]: "UNIQUE constraint failed: website_useraccount.email"
+    - table [ref=e5]:
+      - rowgroup [ref=e6]:
+        - 'row "Request Method: POST" [ref=e7]':
+          - rowheader "Request Method:" [ref=e8]
+          - cell "POST" [ref=e9]
+        - 'row "Request URL: https://automationexercise.com/signup" [ref=e10]':
+          - rowheader "Request URL:" [ref=e11]
+          - cell "https://automationexercise.com/signup" [ref=e12]
+        - 'row "Django Version: 3.2.8" [ref=e13]':
+          - rowheader "Django Version:" [ref=e14]
+          - cell "3.2.8" [ref=e15]
+        - 'row "Exception Type: IntegrityError" [ref=e16]':
+          - rowheader "Exception Type:" [ref=e17]
+          - cell "IntegrityError" [ref=e18]
+        - 'row "Exception Value: UNIQUE constraint failed: website_useraccount.email" [ref=e19]':
+          - rowheader "Exception Value:" [ref=e20]
+          - 'cell "UNIQUE constraint failed: website_useraccount.email" [ref=e21]':
+            - generic [ref=e22]: "UNIQUE constraint failed: website_useraccount.email"
+        - 'row "Exception Location: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/sqlite3/base.py, line 423, in execute" [ref=e23]':
+          - rowheader "Exception Location:" [ref=e24]
+          - cell "/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/sqlite3/base.py, line 423, in execute" [ref=e25]
+        - 'row "Python Executable: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/bin/python3.7_bin" [ref=e26]':
+          - rowheader "Python Executable:" [ref=e27]
+          - cell "/home/duhds4uw5648/virtualenv/automation_exercise/3.7/bin/python3.7_bin" [ref=e28]
+        - 'row "Python Version: 3.7.17" [ref=e29]':
+          - rowheader "Python Version:" [ref=e30]
+          - cell "3.7.17" [ref=e31]
+        - 'row "Python Path: [''/home/duhds4uw5648/automation_exercise'', ''/opt/alt/ruby27/share/passenger/helper-scripts'', ''/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python37.zip'', ''/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python3.7'', ''/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python3.7/lib-dynload'', ''/opt/alt/python37/lib64/python3.7'', ''/opt/alt/python37/lib/python3.7'', ''/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages'', ''/home/duhds4uw5648/automation_exercise'']" [ref=e32]':
+          - rowheader "Python Path:" [ref=e33]
+          - cell "['/home/duhds4uw5648/automation_exercise', '/opt/alt/ruby27/share/passenger/helper-scripts', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python37.zip', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python3.7', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python3.7/lib-dynload', '/opt/alt/python37/lib64/python3.7', '/opt/alt/python37/lib/python3.7', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages', '/home/duhds4uw5648/automation_exercise']" [ref=e34]:
+            - generic [ref=e35]: "['/home/duhds4uw5648/automation_exercise', '/opt/alt/ruby27/share/passenger/helper-scripts', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python37.zip', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python3.7', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib64/python3.7/lib-dynload', '/opt/alt/python37/lib64/python3.7', '/opt/alt/python37/lib/python3.7', '/home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages', '/home/duhds4uw5648/automation_exercise']"
+        - 'row "Server time: Mon, 06 Jul 2026 02:54:03 +0530" [ref=e36]':
+          - rowheader "Server time:" [ref=e37]
+          - cell "Mon, 06 Jul 2026 02:54:03 +0530" [ref=e38]
+  - generic [ref=e39]:
+    - heading "Traceback Switch to copy-and-paste view" [level=2] [ref=e40]:
+      - text: Traceback
+      - link "Switch to copy-and-paste view" [ref=e42] [cursor=pointer]:
+        - /url: "#"
+    - list [ref=e44]:
+      - listitem [ref=e45]:
+        - code [ref=e46]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/utils.py
+        - text: ", line 84, in _execute"
+        - list [ref=e48]:
+          - listitem [ref=e49] [cursor=pointer]:
+            - text: return self.cursor.execute(sql, params)
+            - generic [ref=e50]: …
+        - link "▶ Local vars" [ref=e52] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e53]:
+        - code [ref=e54]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/sqlite3/base.py
+        - text: ", line 423, in execute"
+        - list [ref=e56]:
+          - listitem [ref=e57] [cursor=pointer]:
+            - text: return Database.Cursor.execute(self, query, params)
+            - generic [ref=e58]: …
+        - link "▶ Local vars" [ref=e60] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e61]:
+        - 'heading "The above exception (UNIQUE constraint failed: website_useraccount.email) was the direct cause of the following exception:" [level=3] [ref=e62]'
+      - listitem [ref=e63]:
+        - code [ref=e64]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py
+        - text: ", line 47, in inner"
+        - list [ref=e66]:
+          - listitem [ref=e67] [cursor=pointer]:
+            - text: response = get_response(request)
+            - generic [ref=e68]: …
+        - link "▶ Local vars" [ref=e70] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e71]:
+        - code [ref=e72]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/core/handlers/base.py
+        - text: ", line 181, in _get_response"
+        - list [ref=e74]:
+          - listitem [ref=e75] [cursor=pointer]:
+            - text: response = wrapped_callback(request, *callback_args, **callback_kwargs)
+            - generic [ref=e76]: …
+        - link "▶ Local vars" [ref=e78] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e79]:
+        - code [ref=e80]: /home/duhds4uw5648/automation_exercise/website/views.py
+        - text: ", line 200, in signup"
+        - list [ref=e82]:
+          - listitem [ref=e83] [cursor=pointer]:
+            - text: account.save()
+            - generic [ref=e84]: …
+        - link "▶ Local vars" [ref=e86] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e87]:
+        - code [ref=e88]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/models/base.py
+        - text: ", line 727, in save"
+        - list [ref=e90]:
+          - listitem [ref=e91] [cursor=pointer]:
+            - text: force_update=force_update, update_fields=update_fields)
+            - generic [ref=e92]: …
+        - link "▶ Local vars" [ref=e94] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e95]:
+        - code [ref=e96]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/models/base.py
+        - text: ", line 765, in save_base"
+        - list [ref=e98]:
+          - listitem [ref=e99] [cursor=pointer]:
+            - text: force_update, using, update_fields,
+            - generic [ref=e100]: …
+        - link "▶ Local vars" [ref=e102] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e103]:
+        - code [ref=e104]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/models/base.py
+        - text: ", line 868, in _save_table"
+        - list [ref=e106]:
+          - listitem [ref=e107] [cursor=pointer]:
+            - text: results = self._do_insert(cls._base_manager, using, fields, returning_fields, raw)
+            - generic [ref=e108]: …
+        - link "▶ Local vars" [ref=e110] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e111]:
+        - code [ref=e112]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/models/base.py
+        - text: ", line 908, in _do_insert"
+        - list [ref=e114]:
+          - listitem [ref=e115] [cursor=pointer]:
+            - text: using=using, raw=raw,
+            - generic [ref=e116]: …
+        - link "▶ Local vars" [ref=e118] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e119]:
+        - code [ref=e120]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/models/manager.py
+        - text: ", line 85, in manager_method"
+        - list [ref=e122]:
+          - listitem [ref=e123] [cursor=pointer]:
+            - text: return getattr(self.get_queryset(), name)(*args, **kwargs)
+            - generic [ref=e124]: …
+        - link "▶ Local vars" [ref=e126] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e127]:
+        - code [ref=e128]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/models/query.py
+        - text: ", line 1270, in _insert"
+        - list [ref=e130]:
+          - listitem [ref=e131] [cursor=pointer]:
+            - text: return query.get_compiler(using=using).execute_sql(returning_fields)
+            - generic [ref=e132]: …
+        - link "▶ Local vars" [ref=e134] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e135]:
+        - code [ref=e136]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/models/sql/compiler.py
+        - text: ", line 1416, in execute_sql"
+        - list [ref=e138]:
+          - listitem [ref=e139] [cursor=pointer]:
+            - text: cursor.execute(sql, params)
+            - generic [ref=e140]: …
+        - link "▶ Local vars" [ref=e142] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e143]:
+        - code [ref=e144]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/utils.py
+        - text: ", line 98, in execute"
+        - list [ref=e146]:
+          - listitem [ref=e147] [cursor=pointer]:
+            - text: return super().execute(sql, params)
+            - generic [ref=e148]: …
+        - link "▶ Local vars" [ref=e150] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e151]:
+        - code [ref=e152]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/utils.py
+        - text: ", line 66, in execute"
+        - list [ref=e154]:
+          - listitem [ref=e155] [cursor=pointer]:
+            - text: return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+            - generic [ref=e156]: …
+        - link "▶ Local vars" [ref=e158] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e159]:
+        - code [ref=e160]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/utils.py
+        - text: ", line 75, in _execute_with_wrappers"
+        - list [ref=e162]:
+          - listitem [ref=e163] [cursor=pointer]:
+            - text: return executor(sql, params, many, context)
+            - generic [ref=e164]: …
+        - link "▶ Local vars" [ref=e166] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e167]:
+        - code [ref=e168]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/utils.py
+        - text: ", line 84, in _execute"
+        - list [ref=e170]:
+          - listitem [ref=e171] [cursor=pointer]:
+            - text: return self.cursor.execute(sql, params)
+            - generic [ref=e172]: …
+        - link "▶ Local vars" [ref=e174] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e175]:
+        - code [ref=e176]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/utils.py
+        - text: ", line 90, in __exit__"
+        - list [ref=e178]:
+          - listitem [ref=e179] [cursor=pointer]:
+            - text: raise dj_exc_value.with_traceback(traceback) from exc_value
+            - generic [ref=e180]: …
+        - link "▶ Local vars" [ref=e182] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e183]:
+        - code [ref=e184]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/utils.py
+        - text: ", line 84, in _execute"
+        - list [ref=e186]:
+          - listitem [ref=e187] [cursor=pointer]:
+            - text: return self.cursor.execute(sql, params)
+            - generic [ref=e188]: …
+        - link "▶ Local vars" [ref=e190] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=e191]:
+        - code [ref=e192]: /home/duhds4uw5648/virtualenv/automation_exercise/3.7/lib/python3.7/site-packages/django/db/backends/sqlite3/base.py
+        - text: ", line 423, in execute"
+        - list [ref=e194]:
+          - listitem [ref=e195] [cursor=pointer]:
+            - text: return Database.Cursor.execute(self, query, params)
+            - generic [ref=e196]: …
+        - link "▶ Local vars" [ref=e198] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e199]:
+    - heading "Request information" [level=2] [ref=e200]
+    - heading "USER" [level=3] [ref=e201]
+    - paragraph [ref=e202]: AnonymousUser
+    - heading "GET" [level=3] [ref=e203]
+    - paragraph [ref=e204]: No GET data
+    - heading "POST" [level=3] [ref=e205]
+    - table [ref=e206]:
+      - rowgroup [ref=e207]:
+        - row "Variable Value" [ref=e208]:
+          - columnheader "Variable" [ref=e209]
+          - columnheader "Value" [ref=e210]
+      - rowgroup [ref=e211]:
+        - row "csrfmiddlewaretoken 'CFHbHBOqqd3IbUl1r0116Jd32LcAhtnq50OzxyV7qcKRKZnZThy7h9KDX988WffB'" [ref=e212]:
+          - cell "csrfmiddlewaretoken" [ref=e213]
+          - cell "'CFHbHBOqqd3IbUl1r0116Jd32LcAhtnq50OzxyV7qcKRKZnZThy7h9KDX988WffB'" [ref=e214]:
+            - generic [ref=e215]: "'CFHbHBOqqd3IbUl1r0116Jd32LcAhtnq50OzxyV7qcKRKZnZThy7h9KDX988WffB'"
+        - row "name 'User1783286639663'" [ref=e216]:
+          - cell "name" [ref=e217]
+          - cell "'User1783286639663'" [ref=e218]:
+            - generic [ref=e219]: "'User1783286639663'"
+        - row "email_address 'user_1783286639663@test.com'" [ref=e220]:
+          - cell "email_address" [ref=e221]
+          - cell "'user_1783286639663@test.com'" [ref=e222]:
+            - generic [ref=e223]: "'user_1783286639663@test.com'"
+        - row "password 'Pass_1783286639663'" [ref=e224]:
+          - cell "password" [ref=e225]
+          - cell "'Pass_1783286639663'" [ref=e226]:
+            - generic [ref=e227]: "'Pass_1783286639663'"
+        - row "days ''" [ref=e228]:
+          - cell "days" [ref=e229]
+          - cell "''" [ref=e230]:
+            - generic [ref=e231]: "''"
+        - row "months ''" [ref=e232]:
+          - cell "months" [ref=e233]
+          - cell "''" [ref=e234]:
+            - generic [ref=e235]: "''"
+        - row "years ''" [ref=e236]:
+          - cell "years" [ref=e237]
+          - cell "''" [ref=e238]:
+            - generic [ref=e239]: "''"
+        - row "first_name 'John'" [ref=e240]:
+          - cell "first_name" [ref=e241]
+          - cell "'John'" [ref=e242]:
+            - generic [ref=e243]: "'John'"
+        - row "last_name 'Doe'" [ref=e244]:
+          - cell "last_name" [ref=e245]
+          - cell "'Doe'" [ref=e246]:
+            - generic [ref=e247]: "'Doe'"
+        - row "company ''" [ref=e248]:
+          - cell "company" [ref=e249]
+          - cell "''" [ref=e250]:
+            - generic [ref=e251]: "''"
+        - row "address1 'Street 123'" [ref=e252]:
+          - cell "address1" [ref=e253]
+          - cell "'Street 123'" [ref=e254]:
+            - generic [ref=e255]: "'Street 123'"
+        - row "address2 ''" [ref=e256]:
+          - cell "address2" [ref=e257]
+          - cell "''" [ref=e258]:
+            - generic [ref=e259]: "''"
+        - row "country 'United States'" [ref=e260]:
+          - cell "country" [ref=e261]
+          - cell "'United States'" [ref=e262]:
+            - generic [ref=e263]: "'United States'"
+        - row "state 'TestState'" [ref=e264]:
+          - cell "state" [ref=e265]
+          - cell "'TestState'" [ref=e266]:
+            - generic [ref=e267]: "'TestState'"
+        - row "city 'TestCity'" [ref=e268]:
+          - cell "city" [ref=e269]
+          - cell "'TestCity'" [ref=e270]:
+            - generic [ref=e271]: "'TestCity'"
+        - row "zipcode '10000'" [ref=e272]:
+          - cell "zipcode" [ref=e273]
+          - cell "'10000'" [ref=e274]:
+            - generic [ref=e275]: "'10000'"
+        - row "mobile_number '0700000000'" [ref=e276]:
+          - cell "mobile_number" [ref=e277]
+          - cell "'0700000000'" [ref=e278]:
+            - generic [ref=e279]: "'0700000000'"
+        - row "form_type 'create_account'" [ref=e280]:
+          - cell "form_type" [ref=e281]
+          - cell "'create_account'" [ref=e282]:
+            - generic [ref=e283]: "'create_account'"
+    - heading "FILES" [level=3] [ref=e284]
+    - paragraph [ref=e285]: No FILES data
+    - heading "COOKIES" [level=3] [ref=e286]
+    - table [ref=e287]:
+      - rowgroup [ref=e288]:
+        - row "Variable Value" [ref=e289]:
+          - columnheader "Variable" [ref=e290]
+          - columnheader "Value" [ref=e291]
+      - rowgroup [ref=e292]:
+        - row "csrftoken 'ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj'" [ref=e293]:
+          - cell "csrftoken" [ref=e294]
+          - cell "'ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj'" [ref=e295]:
+            - generic [ref=e296]: "'ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj'"
+        - row "__gads 'ID=a84095af10d53424:T=1783286641:RT=1783286641:S=ALNI_MbIaZ-y1EHUbPliP-ysZBYUVdH4wQ'" [ref=e297]:
+          - cell "__gads" [ref=e298]
+          - cell "'ID=a84095af10d53424:T=1783286641:RT=1783286641:S=ALNI_MbIaZ-y1EHUbPliP-ysZBYUVdH4wQ'" [ref=e299]:
+            - generic [ref=e300]: "'ID=a84095af10d53424:T=1783286641:RT=1783286641:S=ALNI_MbIaZ-y1EHUbPliP-ysZBYUVdH4wQ'"
+        - row "__gpi 'UID=00001414f6ba5741:T=1783286641:RT=1783286641:S=ALNI_Ma1tQhOOJhIEIlbP5V3PmThscL0wg'" [ref=e301]:
+          - cell "__gpi" [ref=e302]
+          - cell "'UID=00001414f6ba5741:T=1783286641:RT=1783286641:S=ALNI_Ma1tQhOOJhIEIlbP5V3PmThscL0wg'" [ref=e303]:
+            - generic [ref=e304]: "'UID=00001414f6ba5741:T=1783286641:RT=1783286641:S=ALNI_Ma1tQhOOJhIEIlbP5V3PmThscL0wg'"
+        - row "__eoi 'ID=0cf6719d0d5b1d4e:T=1783286641:RT=1783286641:S=AA-AfjYqoXamT9lTSkKNgqrYgIOW'" [ref=e305]:
+          - cell "__eoi" [ref=e306]
+          - cell "'ID=0cf6719d0d5b1d4e:T=1783286641:RT=1783286641:S=AA-AfjYqoXamT9lTSkKNgqrYgIOW'" [ref=e307]:
+            - generic [ref=e308]: "'ID=0cf6719d0d5b1d4e:T=1783286641:RT=1783286641:S=AA-AfjYqoXamT9lTSkKNgqrYgIOW'"
+        - row "FCCDCF '%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%225b1c8eba-b6a7-4fb5-936a-937a47417844%5C%22%2C%5B1783286641%2C777000000%5D%5D%22%5D%5D%5D'" [ref=e309]:
+          - cell "FCCDCF" [ref=e310]
+          - cell "'%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%225b1c8eba-b6a7-4fb5-936a-937a47417844%5C%22%2C%5B1783286641%2C777000000%5D%5D%22%5D%5D%5D'" [ref=e311]:
+            - generic [ref=e312]: "'%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%225b1c8eba-b6a7-4fb5-936a-937a47417844%5C%22%2C%5B1783286641%2C777000000%5D%5D%22%5D%5D%5D'"
+    - heading "META" [level=3] [ref=e313]
+    - table [ref=e314]:
+      - rowgroup [ref=e315]:
+        - row "Variable Value" [ref=e316]:
+          - columnheader "Variable" [ref=e317]
+          - columnheader "Value" [ref=e318]
+      - rowgroup [ref=e319]:
+        - row "CONTENT_LENGTH '385'" [ref=e320]:
+          - cell "CONTENT_LENGTH" [ref=e321]
+          - cell "'385'" [ref=e322]:
+            - generic [ref=e323]: "'385'"
+        - row "CONTENT_TYPE 'application/x-www-form-urlencoded'" [ref=e324]:
+          - cell "CONTENT_TYPE" [ref=e325]
+          - cell "'application/x-www-form-urlencoded'" [ref=e326]:
+            - generic [ref=e327]: "'application/x-www-form-urlencoded'"
+        - row "CSRF_COOKIE 'ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj'" [ref=e328]:
+          - cell "CSRF_COOKIE" [ref=e329]
+          - cell "'ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj'" [ref=e330]:
+            - generic [ref=e331]: "'ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj'"
+        - row "H2PUSH 'off'" [ref=e332]:
+          - cell "H2PUSH" [ref=e333]
+          - cell "'off'" [ref=e334]:
+            - generic [ref=e335]: "'off'"
+        - row "H2_PUSH 'off'" [ref=e336]:
+          - cell "H2_PUSH" [ref=e337]
+          - cell "'off'" [ref=e338]:
+            - generic [ref=e339]: "'off'"
+        - row "H2_PUSHED ''" [ref=e340]:
+          - cell "H2_PUSHED" [ref=e341]
+          - cell "''" [ref=e342]:
+            - generic [ref=e343]: "''"
+        - row "H2_PUSHED_ON ''" [ref=e344]:
+          - cell "H2_PUSHED_ON" [ref=e345]
+          - cell "''" [ref=e346]:
+            - generic [ref=e347]: "''"
+        - row "H2_STREAM_ID '101'" [ref=e348]:
+          - cell "H2_STREAM_ID" [ref=e349]
+          - cell "'101'" [ref=e350]:
+            - generic [ref=e351]: "'101'"
+        - row "H2_STREAM_TAG '1568290-1625-101'" [ref=e352]:
+          - cell "H2_STREAM_TAG" [ref=e353]
+          - cell "'1568290-1625-101'" [ref=e354]:
+            - generic [ref=e355]: "'1568290-1625-101'"
+        - row "HTTP2 'on'" [ref=e356]:
+          - cell "HTTP2" [ref=e357]
+          - cell "'on'" [ref=e358]:
+            - generic [ref=e359]: "'on'"
+        - row "HTTPS 'on'" [ref=e360]:
+          - cell "HTTPS" [ref=e361]
+          - cell "'on'" [ref=e362]:
+            - generic [ref=e363]: "'on'"
+        - row "HTTP_ACCEPT 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'" [ref=e364]:
+          - cell "HTTP_ACCEPT" [ref=e365]
+          - cell "'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'" [ref=e366]:
+            - generic [ref=e367]: "'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'"
+        - row "HTTP_ACCEPT_ENCODING 'gzip, br'" [ref=e368]:
+          - cell "HTTP_ACCEPT_ENCODING" [ref=e369]
+          - cell "'gzip, br'" [ref=e370]:
+            - generic [ref=e371]: "'gzip, br'"
+        - row "HTTP_ACCEPT_LANGUAGE 'en-US'" [ref=e372]:
+          - cell "HTTP_ACCEPT_LANGUAGE" [ref=e373]
+          - cell "'en-US'" [ref=e374]:
+            - generic [ref=e375]: "'en-US'"
+        - row "HTTP_CACHE_CONTROL 'max-age=0'" [ref=e376]:
+          - cell "HTTP_CACHE_CONTROL" [ref=e377]
+          - cell "'max-age=0'" [ref=e378]:
+            - generic [ref=e379]: "'max-age=0'"
+        - row "HTTP_CDN_LOOP 'cloudflare; loops=1'" [ref=e380]:
+          - cell "HTTP_CDN_LOOP" [ref=e381]
+          - cell "'cloudflare; loops=1'" [ref=e382]:
+            - generic [ref=e383]: "'cloudflare; loops=1'"
+        - row "HTTP_CF_CONNECTING_IP '46.217.107.230'" [ref=e384]:
+          - cell "HTTP_CF_CONNECTING_IP" [ref=e385]
+          - cell "'46.217.107.230'" [ref=e386]:
+            - generic [ref=e387]: "'46.217.107.230'"
+        - row "HTTP_CF_IPCOUNTRY 'MK'" [ref=e388]:
+          - cell "HTTP_CF_IPCOUNTRY" [ref=e389]
+          - cell "'MK'" [ref=e390]:
+            - generic [ref=e391]: "'MK'"
+        - row "HTTP_CF_RAY 'a1696f32980898a9-ATH'" [ref=e392]:
+          - cell "HTTP_CF_RAY" [ref=e393]
+          - cell "'a1696f32980898a9-ATH'" [ref=e394]:
+            - generic [ref=e395]: "'a1696f32980898a9-ATH'"
+        - 'row "HTTP_CF_VISITOR ''{\"scheme\":\"https\"}''" [ref=e396]':
+          - cell "HTTP_CF_VISITOR" [ref=e397]
+          - 'cell "''{\"scheme\":\"https\"}''" [ref=e398]':
+            - generic [ref=e399]: "'{\"scheme\":\"https\"}'"
+        - row "HTTP_COOKIE ('csrftoken=ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj; ' '__gads=ID=a84095af10d53424:T=1783286641:RT=1783286641:S=ALNI_MbIaZ-y1EHUbPliP-ysZBYUVdH4wQ; ' '__gpi=UID=00001414f6ba5741:T=1783286641:RT=1783286641:S=ALNI_Ma1tQhOOJhIEIlbP5V3PmThscL0wg; ' '__eoi=ID=0cf6719d0d5b1d4e:T=1783286641:RT=1783286641:S=AA-AfjYqoXamT9lTSkKNgqrYgIOW; ' 'FCCDCF=%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%225b1c8eba-b6a7-4fb5-936a-937a47417844%5C%22%2C%5B1783286641%2C777000000%5D%5D%22%5D%5D%5D')" [ref=e400]:
+          - cell "HTTP_COOKIE" [ref=e401]
+          - cell "('csrftoken=ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj; ' '__gads=ID=a84095af10d53424:T=1783286641:RT=1783286641:S=ALNI_MbIaZ-y1EHUbPliP-ysZBYUVdH4wQ; ' '__gpi=UID=00001414f6ba5741:T=1783286641:RT=1783286641:S=ALNI_Ma1tQhOOJhIEIlbP5V3PmThscL0wg; ' '__eoi=ID=0cf6719d0d5b1d4e:T=1783286641:RT=1783286641:S=AA-AfjYqoXamT9lTSkKNgqrYgIOW; ' 'FCCDCF=%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%225b1c8eba-b6a7-4fb5-936a-937a47417844%5C%22%2C%5B1783286641%2C777000000%5D%5D%22%5D%5D%5D')" [ref=e402]:
+            - generic [ref=e403]: ('csrftoken=ghwtyX36cxfHrISGTt6amVCQ1Hsz6Q48JCDRoUaNcwWQ0NUElKDgxl9qW5o7LCWj; ' '__gads=ID=a84095af10d53424:T=1783286641:RT=1783286641:S=ALNI_MbIaZ-y1EHUbPliP-ysZBYUVdH4wQ; ' '__gpi=UID=00001414f6ba5741:T=1783286641:RT=1783286641:S=ALNI_Ma1tQhOOJhIEIlbP5V3PmThscL0wg; ' '__eoi=ID=0cf6719d0d5b1d4e:T=1783286641:RT=1783286641:S=AA-AfjYqoXamT9lTSkKNgqrYgIOW; ' 'FCCDCF=%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%225b1c8eba-b6a7-4fb5-936a-937a47417844%5C%22%2C%5B1783286641%2C777000000%5D%5D%22%5D%5D%5D')
+        - row "HTTP_HOST 'automationexercise.com'" [ref=e404]:
+          - cell "HTTP_HOST" [ref=e405]
+          - cell "'automationexercise.com'" [ref=e406]:
+            - generic [ref=e407]: "'automationexercise.com'"
+        - row "HTTP_ORIGIN 'https://automationexercise.com'" [ref=e408]:
+          - cell "HTTP_ORIGIN" [ref=e409]
+          - cell "'https://automationexercise.com'" [ref=e410]:
+            - generic [ref=e411]: "'https://automationexercise.com'"
+        - row "HTTP_PRIORITY 'u=0, i'" [ref=e412]:
+          - cell "HTTP_PRIORITY" [ref=e413]
+          - cell "'u=0, i'" [ref=e414]:
+            - generic [ref=e415]: "'u=0, i'"
+        - row "HTTP_REFERER 'https://automationexercise.com/signup'" [ref=e416]:
+          - cell "HTTP_REFERER" [ref=e417]
+          - cell "'https://automationexercise.com/signup'" [ref=e418]:
+            - generic [ref=e419]: "'https://automationexercise.com/signup'"
+        - row "HTTP_SEC_CH_UA '\"HeadlessChrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'" [ref=e420]:
+          - cell "HTTP_SEC_CH_UA" [ref=e421]
+          - cell "'\"HeadlessChrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'" [ref=e422]:
+            - generic [ref=e423]: "'\"HeadlessChrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'"
+        - row "HTTP_SEC_CH_UA_MOBILE '?0'" [ref=e424]:
+          - cell "HTTP_SEC_CH_UA_MOBILE" [ref=e425]
+          - cell "'?0'" [ref=e426]:
+            - generic [ref=e427]: "'?0'"
+        - row "HTTP_SEC_CH_UA_PLATFORM '\"Windows\"'" [ref=e428]:
+          - cell "HTTP_SEC_CH_UA_PLATFORM" [ref=e429]
+          - cell "'\"Windows\"'" [ref=e430]:
+            - generic [ref=e431]: "'\"Windows\"'"
+        - row "HTTP_SEC_FETCH_DEST 'document'" [ref=e432]:
+          - cell "HTTP_SEC_FETCH_DEST" [ref=e433]
+          - cell "'document'" [ref=e434]:
+            - generic [ref=e435]: "'document'"
+        - row "HTTP_SEC_FETCH_MODE 'navigate'" [ref=e436]:
+          - cell "HTTP_SEC_FETCH_MODE" [ref=e437]
+          - cell "'navigate'" [ref=e438]:
+            - generic [ref=e439]: "'navigate'"
+        - row "HTTP_SEC_FETCH_SITE 'same-origin'" [ref=e440]:
+          - cell "HTTP_SEC_FETCH_SITE" [ref=e441]
+          - cell "'same-origin'" [ref=e442]:
+            - generic [ref=e443]: "'same-origin'"
+        - row "HTTP_SEC_FETCH_USER '?1'" [ref=e444]:
+          - cell "HTTP_SEC_FETCH_USER" [ref=e445]
+          - cell "'?1'" [ref=e446]:
+            - generic [ref=e447]: "'?1'"
+        - row "HTTP_UPGRADE_INSECURE_REQUESTS '1'" [ref=e448]:
+          - cell "HTTP_UPGRADE_INSECURE_REQUESTS" [ref=e449]
+          - cell "'1'" [ref=e450]:
+            - generic [ref=e451]: "'1'"
+        - row "HTTP_USER_AGENT ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like ' 'Gecko) Chrome/149.0.7827.55 Safari/537.36')" [ref=e452]:
+          - cell "HTTP_USER_AGENT" [ref=e453]
+          - cell "('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like ' 'Gecko) Chrome/149.0.7827.55 Safari/537.36')" [ref=e454]:
+            - generic [ref=e455]: ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like ' 'Gecko) Chrome/149.0.7827.55 Safari/537.36')
+        - row "HTTP_X_FORWARDED_PROTO 'https'" [ref=e456]:
+          - cell "HTTP_X_FORWARDED_PROTO" [ref=e457]
+          - cell "'https'" [ref=e458]:
+            - generic [ref=e459]: "'https'"
+        - row "HTTP_X_HTTPS '1'" [ref=e460]:
+          - cell "HTTP_X_HTTPS" [ref=e461]
+          - cell "'1'" [ref=e462]:
+            - generic [ref=e463]: "'1'"
+        - row "PASSENGER_CONNECT_PASSWORD '********************'" [ref=e464]:
+          - cell "PASSENGER_CONNECT_PASSWORD" [ref=e465]
+          - cell "'********************'" [ref=e466]:
+            - generic [ref=e467]: "'********************'"
+        - row "PATH_INFO '/signup'" [ref=e468]:
+          - cell "PATH_INFO" [ref=e469]
+          - cell "'/signup'" [ref=e470]:
+            - generic [ref=e471]: "'/signup'"
+        - row "QUERY_STRING ''" [ref=e472]:
+          - cell "QUERY_STRING" [ref=e473]
+          - cell "''" [ref=e474]:
+            - generic [ref=e475]: "''"
+        - row "REMOTE_ADDR '46.217.107.230'" [ref=e476]:
+          - cell "REMOTE_ADDR" [ref=e477]
+          - cell "'46.217.107.230'" [ref=e478]:
+            - generic [ref=e479]: "'46.217.107.230'"
+        - row "REMOTE_PORT '11499'" [ref=e480]:
+          - cell "REMOTE_PORT" [ref=e481]
+          - cell "'11499'" [ref=e482]:
+            - generic [ref=e483]: "'11499'"
+        - row "REQUEST_METHOD 'POST'" [ref=e484]:
+          - cell "REQUEST_METHOD" [ref=e485]
+          - cell "'POST'" [ref=e486]:
+            - generic [ref=e487]: "'POST'"
+        - row "REQUEST_URI '/signup'" [ref=e488]:
+          - cell "REQUEST_URI" [ref=e489]
+          - cell "'/signup'" [ref=e490]:
+            - generic [ref=e491]: "'/signup'"
+        - row "SCRIPT_NAME ''" [ref=e492]:
+          - cell "SCRIPT_NAME" [ref=e493]
+          - cell "''" [ref=e494]:
+            - generic [ref=e495]: "''"
+        - row "SCRIPT_URI 'https://automationexercise.com/signup'" [ref=e496]:
+          - cell "SCRIPT_URI" [ref=e497]
+          - cell "'https://automationexercise.com/signup'" [ref=e498]:
+            - generic [ref=e499]: "'https://automationexercise.com/signup'"
+        - row "SCRIPT_URL '/signup'" [ref=e500]:
+          - cell "SCRIPT_URL" [ref=e501]
+          - cell "'/signup'" [ref=e502]:
+            - generic [ref=e503]: "'/signup'"
+        - row "SERVER_NAME 'automationexercise.com'" [ref=e504]:
+          - cell "SERVER_NAME" [ref=e505]
+          - cell "'automationexercise.com'" [ref=e506]:
+            - generic [ref=e507]: "'automationexercise.com'"
+        - row "SERVER_PORT '443'" [ref=e508]:
+          - cell "SERVER_PORT" [ref=e509]
+          - cell "'443'" [ref=e510]:
+            - generic [ref=e511]: "'443'"
+        - row "SERVER_PROTOCOL 'HTTP/1.1'" [ref=e512]:
+          - cell "SERVER_PROTOCOL" [ref=e513]
+          - cell "'HTTP/1.1'" [ref=e514]:
+            - generic [ref=e515]: "'HTTP/1.1'"
+        - row "SERVER_SOFTWARE ('Apache/2.4.68 (cPanel) OpenSSL/1.1.1k mod_bwlimited/1.4 ' 'Phusion_Passenger/6.1.2')" [ref=e516]:
+          - cell "SERVER_SOFTWARE" [ref=e517]
+          - cell "('Apache/2.4.68 (cPanel) OpenSSL/1.1.1k mod_bwlimited/1.4 ' 'Phusion_Passenger/6.1.2')" [ref=e518]:
+            - generic [ref=e519]: ('Apache/2.4.68 (cPanel) OpenSSL/1.1.1k mod_bwlimited/1.4 ' 'Phusion_Passenger/6.1.2')
+        - row "SSL_TLS_SNI 'automationexercise.com'" [ref=e520]:
+          - cell "SSL_TLS_SNI" [ref=e521]
+          - cell "'automationexercise.com'" [ref=e522]:
+            - generic [ref=e523]: "'automationexercise.com'"
+        - row "UNIQUE_ID 'akrLc91zkZf4vsKNYJEYrQAAgRU'" [ref=e524]:
+          - cell "UNIQUE_ID" [ref=e525]
+          - cell "'akrLc91zkZf4vsKNYJEYrQAAgRU'" [ref=e526]:
+            - generic [ref=e527]: "'akrLc91zkZf4vsKNYJEYrQAAgRU'"
+        - row "USER_ID '8307509'" [ref=e528]:
+          - cell "USER_ID" [ref=e529]
+          - cell "'8307509'" [ref=e530]:
+            - generic [ref=e531]: "'8307509'"
+        - row "passenger.hijack '********************'" [ref=e532]:
+          - cell "passenger.hijack" [ref=e533]
+          - cell "'********************'" [ref=e534]:
+            - generic [ref=e535]: "'********************'"
+        - row "wsgi.errors <_io.TextIOWrapper name='<stderr>' mode='w' encoding='UTF-8'>" [ref=e536]:
+          - cell "wsgi.errors" [ref=e537]
+          - cell "<_io.TextIOWrapper name='<stderr>' mode='w' encoding='UTF-8'>" [ref=e538]:
+            - generic [ref=e539]: <_io.TextIOWrapper name='<stderr>' mode='w' encoding='UTF-8'>
+        - row "wsgi.input <_io.BufferedReader name=12>" [ref=e540]:
+          - cell "wsgi.input" [ref=e541]
+          - cell "<_io.BufferedReader name=12>" [ref=e542]:
+            - generic [ref=e543]: <_io.BufferedReader name=12>
+        - row "wsgi.multiprocess True" [ref=e544]:
+          - cell "wsgi.multiprocess" [ref=e545]
+          - cell "True" [ref=e546]:
+            - generic [ref=e547]: "True"
+        - row "wsgi.multithread False" [ref=e548]:
+          - cell "wsgi.multithread" [ref=e549]
+          - cell "False" [ref=e550]:
+            - generic [ref=e551]: "False"
+        - row "wsgi.run_once False" [ref=e552]:
+          - cell "wsgi.run_once" [ref=e553]
+          - cell "False" [ref=e554]:
+            - generic [ref=e555]: "False"
+        - row "wsgi.url_scheme 'https'" [ref=e556]:
+          - cell "wsgi.url_scheme" [ref=e557]
+          - cell "'https'" [ref=e558]:
+            - generic [ref=e559]: "'https'"
+        - row "wsgi.version (1, 0)" [ref=e560]:
+          - cell "wsgi.version" [ref=e561]
+          - cell "(1, 0)" [ref=e562]:
+            - generic [ref=e563]: (1, 0)
+    - heading "Settings" [level=3] [ref=e564]
+    - heading "Using settings module automation_exercise.settings" [level=4] [ref=e565]:
+      - text: Using settings module
+      - code [ref=e566]: automation_exercise.settings
+    - table [ref=e567]:
+      - rowgroup [ref=e568]:
+        - row "Setting Value" [ref=e569]:
+          - columnheader "Setting" [ref=e570]
+          - columnheader "Value" [ref=e571]
+      - rowgroup [ref=e572]:
+        - 'row "ABSOLUTE_URL_OVERRIDES {}" [ref=e573]':
+          - cell "ABSOLUTE_URL_OVERRIDES" [ref=e574]
+          - 'cell "{}" [ref=e575]':
+            - generic [ref=e576]: "{}"
+        - row "ADMINS []" [ref=e577]:
+          - cell "ADMINS" [ref=e578]
+          - cell "[]" [ref=e579]:
+            - generic [ref=e580]: "[]"
+        - row "ALLOWED_HOSTS ['*']" [ref=e581]:
+          - cell "ALLOWED_HOSTS" [ref=e582]
+          - cell "['*']" [ref=e583]:
+            - generic [ref=e584]: "['*']"
+        - row "APPEND_SLASH True" [ref=e585]:
+          - cell "APPEND_SLASH" [ref=e586]
+          - cell "True" [ref=e587]:
+            - generic [ref=e588]: "True"
+        - row "AUTHENTICATION_BACKENDS ['django.contrib.auth.backends.ModelBackend']" [ref=e589]:
+          - cell "AUTHENTICATION_BACKENDS" [ref=e590]
+          - cell "['django.contrib.auth.backends.ModelBackend']" [ref=e591]:
+            - generic [ref=e592]: "['django.contrib.auth.backends.ModelBackend']"
+        - row "AUTH_PASSWORD_VALIDATORS '********************'" [ref=e593]:
+          - cell "AUTH_PASSWORD_VALIDATORS" [ref=e594]
+          - cell "'********************'" [ref=e595]:
+            - generic [ref=e596]: "'********************'"
+        - row "AUTH_USER_MODEL 'auth.User'" [ref=e597]:
+          - cell "AUTH_USER_MODEL" [ref=e598]
+          - cell "'auth.User'" [ref=e599]:
+            - generic [ref=e600]: "'auth.User'"
+        - row "BASE_DIR PosixPath('/home/duhds4uw5648/automation_exercise')" [ref=e601]:
+          - cell "BASE_DIR" [ref=e602]
+          - cell "PosixPath('/home/duhds4uw5648/automation_exercise')" [ref=e603]:
+            - generic [ref=e604]: PosixPath('/home/duhds4uw5648/automation_exercise')
+        - 'row "CACHES {''default'': {''BACKEND'': ''django.core.cache.backends.locmem.LocMemCache''}}" [ref=e605]':
+          - cell "CACHES" [ref=e606]
+          - 'cell "{''default'': {''BACKEND'': ''django.core.cache.backends.locmem.LocMemCache''}}" [ref=e607]':
+            - generic [ref=e608]: "{'default': {'BACKEND': 'django.core.cache.backends.locmem.LocMemCache'}}"
+        - row "CACHE_MIDDLEWARE_ALIAS 'default'" [ref=e609]:
+          - cell "CACHE_MIDDLEWARE_ALIAS" [ref=e610]
+          - cell "'default'" [ref=e611]:
+            - generic [ref=e612]: "'default'"
+        - row "CACHE_MIDDLEWARE_KEY_PREFIX '********************'" [ref=e613]:
+          - cell "CACHE_MIDDLEWARE_KEY_PREFIX" [ref=e614]
+          - cell "'********************'" [ref=e615]:
+            - generic [ref=e616]: "'********************'"
+        - row "CACHE_MIDDLEWARE_SECONDS 600" [ref=e617]:
+          - cell "CACHE_MIDDLEWARE_SECONDS" [ref=e618]
+          - cell "600" [ref=e619]:
+            - generic [ref=e620]: "600"
+        - row "CSRF_COOKIE_AGE 31449600" [ref=e621]:
+          - cell "CSRF_COOKIE_AGE" [ref=e622]
+          - cell "31449600" [ref=e623]:
+            - generic [ref=e624]: "31449600"
+        - row "CSRF_COOKIE_DOMAIN None" [ref=e625]:
+          - cell "CSRF_COOKIE_DOMAIN" [ref=e626]
+          - cell "None" [ref=e627]:
+            - generic [ref=e628]: None
+        - row "CSRF_COOKIE_HTTPONLY False" [ref=e629]:
+          - cell "CSRF_COOKIE_HTTPONLY" [ref=e630]
+          - cell "False" [ref=e631]:
+            - generic [ref=e632]: "False"
+        - row "CSRF_COOKIE_NAME 'csrftoken'" [ref=e633]:
+          - cell "CSRF_COOKIE_NAME" [ref=e634]
+          - cell "'csrftoken'" [ref=e635]:
+            - generic [ref=e636]: "'csrftoken'"
+        - row "CSRF_COOKIE_PATH '/'" [ref=e637]:
+          - cell "CSRF_COOKIE_PATH" [ref=e638]
+          - cell "'/'" [ref=e639]:
+            - generic [ref=e640]: "'/'"
+        - row "CSRF_COOKIE_SAMESITE 'Lax'" [ref=e641]:
+          - cell "CSRF_COOKIE_SAMESITE" [ref=e642]
+          - cell "'Lax'" [ref=e643]:
+            - generic [ref=e644]: "'Lax'"
+        - row "CSRF_COOKIE_SECURE False" [ref=e645]:
+          - cell "CSRF_COOKIE_SECURE" [ref=e646]
+          - cell "False" [ref=e647]:
+            - generic [ref=e648]: "False"
+        - row "CSRF_FAILURE_VIEW 'django.views.csrf.csrf_failure'" [ref=e649]:
+          - cell "CSRF_FAILURE_VIEW" [ref=e650]
+          - cell "'django.views.csrf.csrf_failure'" [ref=e651]:
+            - generic [ref=e652]: "'django.views.csrf.csrf_failure'"
+        - row "CSRF_HEADER_NAME 'HTTP_X_CSRFTOKEN'" [ref=e653]:
+          - cell "CSRF_HEADER_NAME" [ref=e654]
+          - cell "'HTTP_X_CSRFTOKEN'" [ref=e655]:
+            - generic [ref=e656]: "'HTTP_X_CSRFTOKEN'"
+        - row "CSRF_TRUSTED_ORIGINS []" [ref=e657]:
+          - cell "CSRF_TRUSTED_ORIGINS" [ref=e658]
+          - cell "[]" [ref=e659]:
+            - generic [ref=e660]: "[]"
+        - row "CSRF_USE_SESSIONS False" [ref=e661]:
+          - cell "CSRF_USE_SESSIONS" [ref=e662]
+          - cell "False" [ref=e663]:
+            - generic [ref=e664]: "False"
+        - 'row "DATABASES {''default'': {''ATOMIC_REQUESTS'': False, ''AUTOCOMMIT'': True, ''CONN_MAX_AGE'': 0, ''ENGINE'': ''django.db.backends.sqlite3'', ''HOST'': '''', ''NAME'': PosixPath(''/home/duhds4uw5648/automation_exercise/db.sqlite3''), ''OPTIONS'': {}, ''PASSWORD'': ''********************'', ''PORT'': '''', ''TEST'': {''CHARSET'': None, ''COLLATION'': None, ''MIGRATE'': True, ''MIRROR'': None, ''NAME'': None}, ''TIME_ZONE'': None, ''USER'': ''''}}" [ref=e665]':
+          - cell "DATABASES" [ref=e666]
+          - 'cell "{''default'': {''ATOMIC_REQUESTS'': False, ''AUTOCOMMIT'': True, ''CONN_MAX_AGE'': 0, ''ENGINE'': ''django.db.backends.sqlite3'', ''HOST'': '''', ''NAME'': PosixPath(''/home/duhds4uw5648/automation_exercise/db.sqlite3''), ''OPTIONS'': {}, ''PASSWORD'': ''********************'', ''PORT'': '''', ''TEST'': {''CHARSET'': None, ''COLLATION'': None, ''MIGRATE'': True, ''MIRROR'': None, ''NAME'': None}, ''TIME_ZONE'': None, ''USER'': ''''}}" [ref=e667]':
+            - generic [ref=e668]: "{'default': {'ATOMIC_REQUESTS': False, 'AUTOCOMMIT': True, 'CONN_MAX_AGE': 0, 'ENGINE': 'django.db.backends.sqlite3', 'HOST': '', 'NAME': PosixPath('/home/duhds4uw5648/automation_exercise/db.sqlite3'), 'OPTIONS': {}, 'PASSWORD': '********************', 'PORT': '', 'TEST': {'CHARSET': None, 'COLLATION': None, 'MIGRATE': True, 'MIRROR': None, 'NAME': None}, 'TIME_ZONE': None, 'USER': ''}}"
+        - row "DATABASE_ROUTERS []" [ref=e669]:
+          - cell "DATABASE_ROUTERS" [ref=e670]
+          - cell "[]" [ref=e671]:
+            - generic [ref=e672]: "[]"
+        - row "DATA_UPLOAD_MAX_MEMORY_SIZE 2621440" [ref=e673]:
+          - cell "DATA_UPLOAD_MAX_MEMORY_SIZE" [ref=e674]
+          - cell "2621440" [ref=e675]:
+            - generic [ref=e676]: "2621440"
+        - row "DATA_UPLOAD_MAX_NUMBER_FIELDS 1000" [ref=e677]:
+          - cell "DATA_UPLOAD_MAX_NUMBER_FIELDS" [ref=e678]
+          - cell "1000" [ref=e679]:
+            - generic [ref=e680]: "1000"
+        - row "DATETIME_FORMAT 'N j, Y, P'" [ref=e681]:
+          - cell "DATETIME_FORMAT" [ref=e682]
+          - cell "'N j, Y, P'" [ref=e683]:
+            - generic [ref=e684]: "'N j, Y, P'"
+        - row "DATETIME_INPUT_FORMATS ['%Y-%m-%d %H:%M:%S', '%Y-%m-%d %H:%M:%S.%f', '%Y-%m-%d %H:%M', '%m/%d/%Y %H:%M:%S', '%m/%d/%Y %H:%M:%S.%f', '%m/%d/%Y %H:%M', '%m/%d/%y %H:%M:%S', '%m/%d/%y %H:%M:%S.%f', '%m/%d/%y %H:%M']" [ref=e685]:
+          - cell "DATETIME_INPUT_FORMATS" [ref=e686]
+          - cell "['%Y-%m-%d %H:%M:%S', '%Y-%m-%d %H:%M:%S.%f', '%Y-%m-%d %H:%M', '%m/%d/%Y %H:%M:%S', '%m/%d/%Y %H:%M:%S.%f', '%m/%d/%Y %H:%M', '%m/%d/%y %H:%M:%S', '%m/%d/%y %H:%M:%S.%f', '%m/%d/%y %H:%M']" [ref=e687]:
+            - generic [ref=e688]: "['%Y-%m-%d %H:%M:%S', '%Y-%m-%d %H:%M:%S.%f', '%Y-%m-%d %H:%M', '%m/%d/%Y %H:%M:%S', '%m/%d/%Y %H:%M:%S.%f', '%m/%d/%Y %H:%M', '%m/%d/%y %H:%M:%S', '%m/%d/%y %H:%M:%S.%f', '%m/%d/%y %H:%M']"
+        - row "DATE_FORMAT 'N j, Y'" [ref=e689]:
+          - cell "DATE_FORMAT" [ref=e690]
+          - cell "'N j, Y'" [ref=e691]:
+            - generic [ref=e692]: "'N j, Y'"
+        - row "DATE_INPUT_FORMATS ['%Y-%m-%d', '%m/%d/%Y', '%m/%d/%y', '%b %d %Y', '%b %d, %Y', '%d %b %Y', '%d %b, %Y', '%B %d %Y', '%B %d, %Y', '%d %B %Y', '%d %B, %Y']" [ref=e693]:
+          - cell "DATE_INPUT_FORMATS" [ref=e694]
+          - cell "['%Y-%m-%d', '%m/%d/%Y', '%m/%d/%y', '%b %d %Y', '%b %d, %Y', '%d %b %Y', '%d %b, %Y', '%B %d %Y', '%B %d, %Y', '%d %B %Y', '%d %B, %Y']" [ref=e695]:
+            - generic [ref=e696]: "['%Y-%m-%d', '%m/%d/%Y', '%m/%d/%y', '%b %d %Y', '%b %d, %Y', '%d %b %Y', '%d %b, %Y', '%B %d %Y', '%B %d, %Y', '%d %B %Y', '%d %B, %Y']"
+        - row "DEBUG True" [ref=e697]:
+          - cell "DEBUG" [ref=e698]
+          - cell "True" [ref=e699]:
+            - generic [ref=e700]: "True"
+        - row "DEBUG_PROPAGATE_EXCEPTIONS False" [ref=e701]:
+          - cell "DEBUG_PROPAGATE_EXCEPTIONS" [ref=e702]
+          - cell "False" [ref=e703]:
+            - generic [ref=e704]: "False"
+        - row "DECIMAL_SEPARATOR '.'" [ref=e705]:
+          - cell "DECIMAL_SEPARATOR" [ref=e706]
+          - cell "'.'" [ref=e707]:
+            - generic [ref=e708]: "'.'"
+        - row "DEFAULT_AUTO_FIELD 'django.db.models.BigAutoField'" [ref=e709]:
+          - cell "DEFAULT_AUTO_FIELD" [ref=e710]
+          - cell "'django.db.models.BigAutoField'" [ref=e711]:
+            - generic [ref=e712]: "'django.db.models.BigAutoField'"
+        - row "DEFAULT_CHARSET 'utf-8'" [ref=e713]:
+          - cell "DEFAULT_CHARSET" [ref=e714]
+          - cell "'utf-8'" [ref=e715]:
+            - generic [ref=e716]: "'utf-8'"
+        - row "DEFAULT_EXCEPTION_REPORTER 'django.views.debug.ExceptionReporter'" [ref=e717]:
+          - cell "DEFAULT_EXCEPTION_REPORTER" [ref=e718]
+          - cell "'django.views.debug.ExceptionReporter'" [ref=e719]:
+            - generic [ref=e720]: "'django.views.debug.ExceptionReporter'"
+        - row "DEFAULT_EXCEPTION_REPORTER_FILTER 'django.views.debug.SafeExceptionReporterFilter'" [ref=e721]:
+          - cell "DEFAULT_EXCEPTION_REPORTER_FILTER" [ref=e722]
+          - cell "'django.views.debug.SafeExceptionReporterFilter'" [ref=e723]:
+            - generic [ref=e724]: "'django.views.debug.SafeExceptionReporterFilter'"
+        - row "DEFAULT_FILE_STORAGE 'django.core.files.storage.FileSystemStorage'" [ref=e725]:
+          - cell "DEFAULT_FILE_STORAGE" [ref=e726]
+          - cell "'django.core.files.storage.FileSystemStorage'" [ref=e727]:
+            - generic [ref=e728]: "'django.core.files.storage.FileSystemStorage'"
+        - row "DEFAULT_FROM_EMAIL 'webmaster@localhost'" [ref=e729]:
+          - cell "DEFAULT_FROM_EMAIL" [ref=e730]
+          - cell "'webmaster@localhost'" [ref=e731]:
+            - generic [ref=e732]: "'webmaster@localhost'"
+        - row "DEFAULT_HASHING_ALGORITHM 'sha256'" [ref=e733]:
+          - cell "DEFAULT_HASHING_ALGORITHM" [ref=e734]
+          - cell "'sha256'" [ref=e735]:
+            - generic [ref=e736]: "'sha256'"
+        - row "DEFAULT_INDEX_TABLESPACE ''" [ref=e737]:
+          - cell "DEFAULT_INDEX_TABLESPACE" [ref=e738]
+          - cell "''" [ref=e739]:
+            - generic [ref=e740]: "''"
+        - row "DEFAULT_TABLESPACE ''" [ref=e741]:
+          - cell "DEFAULT_TABLESPACE" [ref=e742]
+          - cell "''" [ref=e743]:
+            - generic [ref=e744]: "''"
+        - row "DISALLOWED_USER_AGENTS []" [ref=e745]:
+          - cell "DISALLOWED_USER_AGENTS" [ref=e746]
+          - cell "[]" [ref=e747]:
+            - generic [ref=e748]: "[]"
+        - row "EMAIL_BACKEND 'django.core.mail.backends.smtp.EmailBackend'" [ref=e749]:
+          - cell "EMAIL_BACKEND" [ref=e750]
+          - cell "'django.core.mail.backends.smtp.EmailBackend'" [ref=e751]:
+            - generic [ref=e752]: "'django.core.mail.backends.smtp.EmailBackend'"
+        - row "EMAIL_HOST 'localhost'" [ref=e753]:
+          - cell "EMAIL_HOST" [ref=e754]
+          - cell "'localhost'" [ref=e755]:
+            - generic [ref=e756]: "'localhost'"
+        - row "EMAIL_HOST_PASSWORD '********************'" [ref=e757]:
+          - cell "EMAIL_HOST_PASSWORD" [ref=e758]
+          - cell "'********************'" [ref=e759]:
+            - generic [ref=e760]: "'********************'"
+        - row "EMAIL_HOST_USER ''" [ref=e761]:
+          - cell "EMAIL_HOST_USER" [ref=e762]
+          - cell "''" [ref=e763]:
+            - generic [ref=e764]: "''"
+        - row "EMAIL_PORT 25" [ref=e765]:
+          - cell "EMAIL_PORT" [ref=e766]
+          - cell "25" [ref=e767]:
+            - generic [ref=e768]: "25"
+        - row "EMAIL_SSL_CERTFILE None" [ref=e769]:
+          - cell "EMAIL_SSL_CERTFILE" [ref=e770]
+          - cell "None" [ref=e771]:
+            - generic [ref=e772]: None
+        - row "EMAIL_SSL_KEYFILE '********************'" [ref=e773]:
+          - cell "EMAIL_SSL_KEYFILE" [ref=e774]
+          - cell "'********************'" [ref=e775]:
+            - generic [ref=e776]: "'********************'"
+        - row "EMAIL_SUBJECT_PREFIX '[Django] '" [ref=e777]:
+          - cell "EMAIL_SUBJECT_PREFIX" [ref=e778]
+          - cell "'[Django] '" [ref=e779]:
+            - generic [ref=e780]: "'[Django] '"
+        - row "EMAIL_TIMEOUT None" [ref=e781]:
+          - cell "EMAIL_TIMEOUT" [ref=e782]
+          - cell "None" [ref=e783]:
+            - generic [ref=e784]: None
+        - row "EMAIL_USE_LOCALTIME False" [ref=e785]:
+          - cell "EMAIL_USE_LOCALTIME" [ref=e786]
+          - cell "False" [ref=e787]:
+            - generic [ref=e788]: "False"
+        - row "EMAIL_USE_SSL False" [ref=e789]:
+          - cell "EMAIL_USE_SSL" [ref=e790]
+          - cell "False" [ref=e791]:
+            - generic [ref=e792]: "False"
+        - row "EMAIL_USE_TLS False" [ref=e793]:
+          - cell "EMAIL_USE_TLS" [ref=e794]
+          - cell "False" [ref=e795]:
+            - generic [ref=e796]: "False"
+        - row "FILE_UPLOAD_DIRECTORY_PERMISSIONS None" [ref=e797]:
+          - cell "FILE_UPLOAD_DIRECTORY_PERMISSIONS" [ref=e798]
+          - cell "None" [ref=e799]:
+            - generic [ref=e800]: None
+        - row "FILE_UPLOAD_HANDLERS ['django.core.files.uploadhandler.MemoryFileUploadHandler', 'django.core.files.uploadhandler.TemporaryFileUploadHandler']" [ref=e801]:
+          - cell "FILE_UPLOAD_HANDLERS" [ref=e802]
+          - cell "['django.core.files.uploadhandler.MemoryFileUploadHandler', 'django.core.files.uploadhandler.TemporaryFileUploadHandler']" [ref=e803]:
+            - generic [ref=e804]: "['django.core.files.uploadhandler.MemoryFileUploadHandler', 'django.core.files.uploadhandler.TemporaryFileUploadHandler']"
+        - row "FILE_UPLOAD_MAX_MEMORY_SIZE 2621440" [ref=e805]:
+          - cell "FILE_UPLOAD_MAX_MEMORY_SIZE" [ref=e806]
+          - cell "2621440" [ref=e807]:
+            - generic [ref=e808]: "2621440"
+        - row "FILE_UPLOAD_PERMISSIONS 420" [ref=e809]:
+          - cell "FILE_UPLOAD_PERMISSIONS" [ref=e810]
+          - cell "420" [ref=e811]:
+            - generic [ref=e812]: "420"
+        - row "FILE_UPLOAD_TEMP_DIR None" [ref=e813]:
+          - cell "FILE_UPLOAD_TEMP_DIR" [ref=e814]
+          - cell "None" [ref=e815]:
+            - generic [ref=e816]: None
+        - row "FIRST_DAY_OF_WEEK 0" [ref=e817]:
+          - cell "FIRST_DAY_OF_WEEK" [ref=e818]
+          - cell "0" [ref=e819]:
+            - generic [ref=e820]: "0"
+        - row "FIXTURE_DIRS []" [ref=e821]:
+          - cell "FIXTURE_DIRS" [ref=e822]
+          - cell "[]" [ref=e823]:
+            - generic [ref=e824]: "[]"
+        - row "FORCE_SCRIPT_NAME None" [ref=e825]:
+          - cell "FORCE_SCRIPT_NAME" [ref=e826]
+          - cell "None" [ref=e827]:
+            - generic [ref=e828]: None
+        - row "FORMAT_MODULE_PATH None" [ref=e829]:
+          - cell "FORMAT_MODULE_PATH" [ref=e830]
+          - cell "None" [ref=e831]:
+            - generic [ref=e832]: None
+        - row "FORM_RENDERER 'django.forms.renderers.DjangoTemplates'" [ref=e833]:
+          - cell "FORM_RENDERER" [ref=e834]
+          - cell "'django.forms.renderers.DjangoTemplates'" [ref=e835]:
+            - generic [ref=e836]: "'django.forms.renderers.DjangoTemplates'"
+        - row "IGNORABLE_404_URLS []" [ref=e837]:
+          - cell "IGNORABLE_404_URLS" [ref=e838]
+          - cell "[]" [ref=e839]:
+            - generic [ref=e840]: "[]"
+        - row "INSTALLED_APPS ['django.contrib.admin', 'django.contrib.auth', 'django.contrib.contenttypes', 'django.contrib.sessions', 'django.contrib.messages', 'django.contrib.staticfiles', 'website', 'apis', 'rest_framework']" [ref=e841]:
+          - cell "INSTALLED_APPS" [ref=e842]
+          - cell "['django.contrib.admin', 'django.contrib.auth', 'django.contrib.contenttypes', 'django.contrib.sessions', 'django.contrib.messages', 'django.contrib.staticfiles', 'website', 'apis', 'rest_framework']" [ref=e843]:
+            - generic [ref=e844]: "['django.contrib.admin', 'django.contrib.auth', 'django.contrib.contenttypes', 'django.contrib.sessions', 'django.contrib.messages', 'django.contrib.staticfiles', 'website', 'apis', 'rest_framework']"
+        - row "INTERNAL_IPS []" [ref=e845]:
+          - cell "INTERNAL_IPS" [ref=e846]
+          - cell "[]" [ref=e847]:
+            - generic [ref=e848]: "[]"
+        - row [ref=e849]:
+          - cell "LANGUAGES" [ref=e850]
+          - cell [ref=e851]:
+            - generic [ref=e852]: "[('af', 'Afrikaans'), ('ar', 'Arabic'), ('ar-dz', 'Algerian Arabic'), ('ast', 'Asturian'), ('az', 'Azerbaijani'), ('bg', 'Bulgarian'), ('be', 'Belarusian'), ('bn', 'Bengali'), ('br', 'Breton'), ('bs', 'Bosnian'), ('ca', 'Catalan'), ('cs', 'Czech'), ('cy', 'Welsh'), ('da', 'Danish'), ('de', 'German'), ('dsb', 'Lower Sorbian'), ('el', 'Greek'), ('en', 'English'), ('en-au', 'Australian English'), ('en-gb', 'British English'), ('eo', 'Esperanto'), ('es', 'Spanish'), ('es-ar', 'Argentinian Spanish'), ('es-co', 'Colombian Spanish'), ('es-mx', 'Mexican Spanish'), ('es-ni', 'Nicaraguan Spanish'), ('es-ve', 'Venezuelan Spanish'), ('et', 'Estonian'), ('eu', 'Basque'), ('fa', 'Persian'), ('fi', 'Finnish'), ('fr', 'French'), ('fy', 'Frisian'), ('ga', 'Irish'), ('gd', 'Scottish Gaelic'), ('gl', 'Galician'), ('he', 'Hebrew'), ('hi', 'Hindi'), ('hr', 'Croatian'), ('hsb', 'Upper Sorbian'), ('hu', 'Hungarian'), ('hy', 'Armenian'), ('ia', 'Interlingua'), ('id', 'Indonesian'), ('ig', 'Igbo'), ('io', 'Ido'), ('is', 'Icelandic'), ('it', 'Italian'), ('ja', 'Japanese'), ('ka', 'Georgian'), ('kab', 'Kabyle'), ('kk', 'Kazakh'), ('km', 'Khmer'), ('kn', 'Kannada'), ('ko', 'Korean'), ('ky', 'Kyrgyz'), ('lb', 'Luxembourgish'), ('lt', 'Lithuanian'), ('lv', 'Latvian'), ('mk', 'Macedonian'), ('ml', 'Malayalam'), ('mn', 'Mongolian'), ('mr', 'Marathi'), ('my', 'Burmese'), ('nb', 'Norwegian Bokmål'), ('ne', 'Nepali'), ('nl', 'Dutch'), ('nn', 'Norwegian Nynorsk'), ('os', 'Ossetic'), ('pa', 'Punjabi'), ('pl', 'Polish'), ('pt', 'Portuguese'), ('pt-br', 'Brazilian Portuguese'), ('ro', 'Romanian'), ('ru', 'Russian'), ('sk', 'Slovak'), ('sl', 'Slovenian'), ('sq', 'Albanian'), ('sr', 'Serbian'), ('sr-latn', 'Serbian Latin'), ('sv', 'Swedish'), ('sw', 'Swahili'), ('ta', 'Tamil'), ('te', 'Telugu'), ('tg', 'Tajik'), ('th', 'Thai'), ('tk', 'Turkmen'), ('tr', 'Turkish'), ('tt', 'Tatar'), ('udm', 'Udmurt'), ('uk', 'Ukrainian'), ('ur', 'Urdu'), ('uz', 'Uzbek'), ('vi', 'Vietnamese'), ('zh-hans', 'Simplified Chinese'), ('zh-hant', 'Traditional Chinese')]"
+        - row "LANGUAGES_BIDI ['he', 'ar', 'ar-dz', 'fa', 'ur']" [ref=e853]:
+          - cell "LANGUAGES_BIDI" [ref=e854]
+          - cell "['he', 'ar', 'ar-dz', 'fa', 'ur']" [ref=e855]:
+            - generic [ref=e856]: "['he', 'ar', 'ar-dz', 'fa', 'ur']"
+        - row "LANGUAGE_CODE 'en-us'" [ref=e857]:
+          - cell "LANGUAGE_CODE" [ref=e858]
+          - cell "'en-us'" [ref=e859]:
+            - generic [ref=e860]: "'en-us'"
+        - row "LANGUAGE_COOKIE_AGE None" [ref=e861]:
+          - cell "LANGUAGE_COOKIE_AGE" [ref=e862]
+          - cell "None" [ref=e863]:
+            - generic [ref=e864]: None
+        - row "LANGUAGE_COOKIE_DOMAIN None" [ref=e865]:
+          - cell "LANGUAGE_COOKIE_DOMAIN" [ref=e866]
+          - cell "None" [ref=e867]:
+            - generic [ref=e868]: None
+        - row "LANGUAGE_COOKIE_HTTPONLY False" [ref=e869]:
+          - cell "LANGUAGE_COOKIE_HTTPONLY" [ref=e870]
+          - cell "False" [ref=e871]:
+            - generic [ref=e872]: "False"
+        - row "LANGUAGE_COOKIE_NAME 'django_language'" [ref=e873]:
+          - cell "LANGUAGE_COOKIE_NAME" [ref=e874]
+          - cell "'django_language'" [ref=e875]:
+            - generic [ref=e876]: "'django_language'"
+        - row "LANGUAGE_COOKIE_PATH '/'" [ref=e877]:
+          - cell "LANGUAGE_COOKIE_PATH" [ref=e878]
+          - cell "'/'" [ref=e879]:
+            - generic [ref=e880]: "'/'"
+        - row "LANGUAGE_COOKIE_SAMESITE None" [ref=e881]:
+          - cell "LANGUAGE_COOKIE_SAMESITE" [ref=e882]
+          - cell "None" [ref=e883]:
+            - generic [ref=e884]: None
+        - row "LANGUAGE_COOKIE_SECURE False" [ref=e885]:
+          - cell "LANGUAGE_COOKIE_SECURE" [ref=e886]
+          - cell "False" [ref=e887]:
+            - generic [ref=e888]: "False"
+        - row "LOCALE_PATHS []" [ref=e889]:
+          - cell "LOCALE_PATHS" [ref=e890]
+          - cell "[]" [ref=e891]:
+            - generic [ref=e892]: "[]"
+        - 'row "LOGGING {}" [ref=e893]':
+          - cell "LOGGING" [ref=e894]
+          - 'cell "{}" [ref=e895]':
+            - generic [ref=e896]: "{}"
+        - row "LOGGING_CONFIG 'logging.config.dictConfig'" [ref=e897]:
+          - cell "LOGGING_CONFIG" [ref=e898]
+          - cell "'logging.config.dictConfig'" [ref=e899]:
+            - generic [ref=e900]: "'logging.config.dictConfig'"
+        - row "LOGIN_REDIRECT_URL '/accounts/profile/'" [ref=e901]:
+          - cell "LOGIN_REDIRECT_URL" [ref=e902]
+          - cell "'/accounts/profile/'" [ref=e903]:
+            - generic [ref=e904]: "'/accounts/profile/'"
+        - row "LOGIN_URL '/accounts/login/'" [ref=e905]:
+          - cell "LOGIN_URL" [ref=e906]
+          - cell "'/accounts/login/'" [ref=e907]:
+            - generic [ref=e908]: "'/accounts/login/'"
+        - row "LOGOUT_REDIRECT_URL None" [ref=e909]:
+          - cell "LOGOUT_REDIRECT_URL" [ref=e910]
+          - cell "None" [ref=e911]:
+            - generic [ref=e912]: None
+        - row "MANAGERS []" [ref=e913]:
+          - cell "MANAGERS" [ref=e914]
+          - cell "[]" [ref=e915]:
+            - generic [ref=e916]: "[]"
+        - row "MEDIA_ROOT ''" [ref=e917]:
+          - cell "MEDIA_ROOT" [ref=e918]
+          - cell "''" [ref=e919]:
+            - generic [ref=e920]: "''"
+        - row "MEDIA_URL '/'" [ref=e921]:
+          - cell "MEDIA_URL" [ref=e922]
+          - cell "'/'" [ref=e923]:
+            - generic [ref=e924]: "'/'"
+        - row "MESSAGE_STORAGE 'django.contrib.messages.storage.fallback.FallbackStorage'" [ref=e925]:
+          - cell "MESSAGE_STORAGE" [ref=e926]
+          - cell "'django.contrib.messages.storage.fallback.FallbackStorage'" [ref=e927]:
+            - generic [ref=e928]: "'django.contrib.messages.storage.fallback.FallbackStorage'"
+        - row "MIDDLEWARE ['django.middleware.security.SecurityMiddleware', 'django.contrib.sessions.middleware.SessionMiddleware', 'django.middleware.common.CommonMiddleware', 'django.middleware.csrf.CsrfViewMiddleware', 'django.contrib.auth.middleware.AuthenticationMiddleware', 'django.contrib.messages.middleware.MessageMiddleware', 'django.middleware.clickjacking.XFrameOptionsMiddleware']" [ref=e929]:
+          - cell "MIDDLEWARE" [ref=e930]
+          - cell "['django.middleware.security.SecurityMiddleware', 'django.contrib.sessions.middleware.SessionMiddleware', 'django.middleware.common.CommonMiddleware', 'django.middleware.csrf.CsrfViewMiddleware', 'django.contrib.auth.middleware.AuthenticationMiddleware', 'django.contrib.messages.middleware.MessageMiddleware', 'django.middleware.clickjacking.XFrameOptionsMiddleware']" [ref=e931]:
+            - generic [ref=e932]: "['django.middleware.security.SecurityMiddleware', 'django.contrib.sessions.middleware.SessionMiddleware', 'django.middleware.common.CommonMiddleware', 'django.middleware.csrf.CsrfViewMiddleware', 'django.contrib.auth.middleware.AuthenticationMiddleware', 'django.contrib.messages.middleware.MessageMiddleware', 'django.middleware.clickjacking.XFrameOptionsMiddleware']"
+        - 'row "MIGRATION_MODULES {}" [ref=e933]':
+          - cell "MIGRATION_MODULES" [ref=e934]
+          - 'cell "{}" [ref=e935]':
+            - generic [ref=e936]: "{}"
+        - row "MONTH_DAY_FORMAT 'F j'" [ref=e937]:
+          - cell "MONTH_DAY_FORMAT" [ref=e938]
+          - cell "'F j'" [ref=e939]:
+            - generic [ref=e940]: "'F j'"
+        - row "NUMBER_GROUPING 0" [ref=e941]:
+          - cell "NUMBER_GROUPING" [ref=e942]
+          - cell "0" [ref=e943]:
+            - generic [ref=e944]: "0"
+        - row "PASSWORD_HASHERS '********************'" [ref=e945]:
+          - cell "PASSWORD_HASHERS" [ref=e946]
+          - cell "'********************'" [ref=e947]:
+            - generic [ref=e948]: "'********************'"
+        - row "PASSWORD_RESET_TIMEOUT '********************'" [ref=e949]:
+          - cell "PASSWORD_RESET_TIMEOUT" [ref=e950]
+          - cell "'********************'" [ref=e951]:
+            - generic [ref=e952]: "'********************'"
+        - row "PASSWORD_RESET_TIMEOUT_DAYS '********************'" [ref=e953]:
+          - cell "PASSWORD_RESET_TIMEOUT_DAYS" [ref=e954]
+          - cell "'********************'" [ref=e955]:
+            - generic [ref=e956]: "'********************'"
+        - row "PREPEND_WWW False" [ref=e957]:
+          - cell "PREPEND_WWW" [ref=e958]
+          - cell "False" [ref=e959]:
+            - generic [ref=e960]: "False"
+        - row "ROOT_URLCONF 'automation_exercise.urls'" [ref=e961]:
+          - cell "ROOT_URLCONF" [ref=e962]
+          - cell "'automation_exercise.urls'" [ref=e963]:
+            - generic [ref=e964]: "'automation_exercise.urls'"
+        - row "SECRET_KEY '********************'" [ref=e965]:
+          - cell "SECRET_KEY" [ref=e966]
+          - cell "'********************'" [ref=e967]:
+            - generic [ref=e968]: "'********************'"
+        - row "SECURE_BROWSER_XSS_FILTER False" [ref=e969]:
+          - cell "SECURE_BROWSER_XSS_FILTER" [ref=e970]
+          - cell "False" [ref=e971]:
+            - generic [ref=e972]: "False"
+        - row "SECURE_CONTENT_TYPE_NOSNIFF True" [ref=e973]:
+          - cell "SECURE_CONTENT_TYPE_NOSNIFF" [ref=e974]
+          - cell "True" [ref=e975]:
+            - generic [ref=e976]: "True"
+        - row "SECURE_HSTS_INCLUDE_SUBDOMAINS False" [ref=e977]:
+          - cell "SECURE_HSTS_INCLUDE_SUBDOMAINS" [ref=e978]
+          - cell "False" [ref=e979]:
+            - generic [ref=e980]: "False"
+        - row "SECURE_HSTS_PRELOAD False" [ref=e981]:
+          - cell "SECURE_HSTS_PRELOAD" [ref=e982]
+          - cell "False" [ref=e983]:
+            - generic [ref=e984]: "False"
+        - row "SECURE_HSTS_SECONDS 0" [ref=e985]:
+          - cell "SECURE_HSTS_SECONDS" [ref=e986]
+          - cell "0" [ref=e987]:
+            - generic [ref=e988]: "0"
+        - row "SECURE_PROXY_SSL_HEADER None" [ref=e989]:
+          - cell "SECURE_PROXY_SSL_HEADER" [ref=e990]
+          - cell "None" [ref=e991]:
+            - generic [ref=e992]: None
+        - row "SECURE_REDIRECT_EXEMPT []" [ref=e993]:
+          - cell "SECURE_REDIRECT_EXEMPT" [ref=e994]
+          - cell "[]" [ref=e995]:
+            - generic [ref=e996]: "[]"
+        - row "SECURE_REFERRER_POLICY 'same-origin'" [ref=e997]:
+          - cell "SECURE_REFERRER_POLICY" [ref=e998]
+          - cell "'same-origin'" [ref=e999]:
+            - generic [ref=e1000]: "'same-origin'"
+        - row "SECURE_SSL_HOST None" [ref=e1001]:
+          - cell "SECURE_SSL_HOST" [ref=e1002]
+          - cell "None" [ref=e1003]:
+            - generic [ref=e1004]: None
+        - row "SECURE_SSL_REDIRECT False" [ref=e1005]:
+          - cell "SECURE_SSL_REDIRECT" [ref=e1006]
+          - cell "False" [ref=e1007]:
+            - generic [ref=e1008]: "False"
+        - row "SERVER_EMAIL 'root@localhost'" [ref=e1009]:
+          - cell "SERVER_EMAIL" [ref=e1010]
+          - cell "'root@localhost'" [ref=e1011]:
+            - generic [ref=e1012]: "'root@localhost'"
+        - row "SESSION_CACHE_ALIAS 'default'" [ref=e1013]:
+          - cell "SESSION_CACHE_ALIAS" [ref=e1014]
+          - cell "'default'" [ref=e1015]:
+            - generic [ref=e1016]: "'default'"
+        - row "SESSION_COOKIE_AGE 1209600" [ref=e1017]:
+          - cell "SESSION_COOKIE_AGE" [ref=e1018]
+          - cell "1209600" [ref=e1019]:
+            - generic [ref=e1020]: "1209600"
+        - row "SESSION_COOKIE_DOMAIN None" [ref=e1021]:
+          - cell "SESSION_COOKIE_DOMAIN" [ref=e1022]
+          - cell "None" [ref=e1023]:
+            - generic [ref=e1024]: None
+        - row "SESSION_COOKIE_HTTPONLY True" [ref=e1025]:
+          - cell "SESSION_COOKIE_HTTPONLY" [ref=e1026]
+          - cell "True" [ref=e1027]:
+            - generic [ref=e1028]: "True"
+        - row "SESSION_COOKIE_NAME 'sessionid'" [ref=e1029]:
+          - cell "SESSION_COOKIE_NAME" [ref=e1030]
+          - cell "'sessionid'" [ref=e1031]:
+            - generic [ref=e1032]: "'sessionid'"
+        - row "SESSION_COOKIE_PATH '/'" [ref=e1033]:
+          - cell "SESSION_COOKIE_PATH" [ref=e1034]
+          - cell "'/'" [ref=e1035]:
+            - generic [ref=e1036]: "'/'"
+        - row "SESSION_COOKIE_SAMESITE 'Lax'" [ref=e1037]:
+          - cell "SESSION_COOKIE_SAMESITE" [ref=e1038]
+          - cell "'Lax'" [ref=e1039]:
+            - generic [ref=e1040]: "'Lax'"
+        - row "SESSION_COOKIE_SECURE False" [ref=e1041]:
+          - cell "SESSION_COOKIE_SECURE" [ref=e1042]
+          - cell "False" [ref=e1043]:
+            - generic [ref=e1044]: "False"
+        - row "SESSION_ENGINE 'django.contrib.sessions.backends.db'" [ref=e1045]:
+          - cell "SESSION_ENGINE" [ref=e1046]
+          - cell "'django.contrib.sessions.backends.db'" [ref=e1047]:
+            - generic [ref=e1048]: "'django.contrib.sessions.backends.db'"
+        - row "SESSION_EXPIRE_AT_BROWSER_CLOSE False" [ref=e1049]:
+          - cell "SESSION_EXPIRE_AT_BROWSER_CLOSE" [ref=e1050]
+          - cell "False" [ref=e1051]:
+            - generic [ref=e1052]: "False"
+        - row "SESSION_FILE_PATH None" [ref=e1053]:
+          - cell "SESSION_FILE_PATH" [ref=e1054]
+          - cell "None" [ref=e1055]:
+            - generic [ref=e1056]: None
+        - row "SESSION_SAVE_EVERY_REQUEST False" [ref=e1057]:
+          - cell "SESSION_SAVE_EVERY_REQUEST" [ref=e1058]
+          - cell "False" [ref=e1059]:
+            - generic [ref=e1060]: "False"
+        - row "SESSION_SERIALIZER 'django.contrib.sessions.serializers.JSONSerializer'" [ref=e1061]:
+          - cell "SESSION_SERIALIZER" [ref=e1062]
+          - cell "'django.contrib.sessions.serializers.JSONSerializer'" [ref=e1063]:
+            - generic [ref=e1064]: "'django.contrib.sessions.serializers.JSONSerializer'"
+        - row "SETTINGS_MODULE 'automation_exercise.settings'" [ref=e1065]:
+          - cell "SETTINGS_MODULE" [ref=e1066]
+          - cell "'automation_exercise.settings'" [ref=e1067]:
+            - generic [ref=e1068]: "'automation_exercise.settings'"
+        - row "SHORT_DATETIME_FORMAT 'm/d/Y P'" [ref=e1069]:
+          - cell "SHORT_DATETIME_FORMAT" [ref=e1070]
+          - cell "'m/d/Y P'" [ref=e1071]:
+            - generic [ref=e1072]: "'m/d/Y P'"
+        - row "SHORT_DATE_FORMAT 'm/d/Y'" [ref=e1073]:
+          - cell "SHORT_DATE_FORMAT" [ref=e1074]
+          - cell "'m/d/Y'" [ref=e1075]:
+            - generic [ref=e1076]: "'m/d/Y'"
+        - row "SIGNING_BACKEND 'django.core.signing.TimestampSigner'" [ref=e1077]:
+          - cell "SIGNING_BACKEND" [ref=e1078]
+          - cell "'django.core.signing.TimestampSigner'" [ref=e1079]:
+            - generic [ref=e1080]: "'django.core.signing.TimestampSigner'"
+        - row "SILENCED_SYSTEM_CHECKS []" [ref=e1081]:
+          - cell "SILENCED_SYSTEM_CHECKS" [ref=e1082]
+          - cell "[]" [ref=e1083]:
+            - generic [ref=e1084]: "[]"
+        - row "STATICFILES_DIRS []" [ref=e1085]:
+          - cell "STATICFILES_DIRS" [ref=e1086]
+          - cell "[]" [ref=e1087]:
+            - generic [ref=e1088]: "[]"
+        - row "STATICFILES_FINDERS ['django.contrib.staticfiles.finders.FileSystemFinder', 'django.contrib.staticfiles.finders.AppDirectoriesFinder']" [ref=e1089]:
+          - cell "STATICFILES_FINDERS" [ref=e1090]
+          - cell "['django.contrib.staticfiles.finders.FileSystemFinder', 'django.contrib.staticfiles.finders.AppDirectoriesFinder']" [ref=e1091]:
+            - generic [ref=e1092]: "['django.contrib.staticfiles.finders.FileSystemFinder', 'django.contrib.staticfiles.finders.AppDirectoriesFinder']"
+        - row "STATICFILES_STORAGE 'django.contrib.staticfiles.storage.StaticFilesStorage'" [ref=e1093]:
+          - cell "STATICFILES_STORAGE" [ref=e1094]
+          - cell "'django.contrib.staticfiles.storage.StaticFilesStorage'" [ref=e1095]:
+            - generic [ref=e1096]: "'django.contrib.staticfiles.storage.StaticFilesStorage'"
+        - row "STATIC_ROOT '/home/duhds4uw5648/automation_exercise/static'" [ref=e1097]:
+          - cell "STATIC_ROOT" [ref=e1098]
+          - cell "'/home/duhds4uw5648/automation_exercise/static'" [ref=e1099]:
+            - generic [ref=e1100]: "'/home/duhds4uw5648/automation_exercise/static'"
+        - row "STATIC_URL '/static/'" [ref=e1101]:
+          - cell "STATIC_URL" [ref=e1102]
+          - cell "'/static/'" [ref=e1103]:
+            - generic [ref=e1104]: "'/static/'"
+        - 'row "TEMPLATES [{''APP_DIRS'': True, ''BACKEND'': ''django.template.backends.django.DjangoTemplates'', ''DIRS'': [], ''OPTIONS'': {''context_processors'': [''django.template.context_processors.debug'', ''django.template.context_processors.request'', ''django.contrib.auth.context_processors.auth'', ''django.contrib.messages.context_processors.messages'']}}]" [ref=e1105]':
+          - cell "TEMPLATES" [ref=e1106]
+          - 'cell "[{''APP_DIRS'': True, ''BACKEND'': ''django.template.backends.django.DjangoTemplates'', ''DIRS'': [], ''OPTIONS'': {''context_processors'': [''django.template.context_processors.debug'', ''django.template.context_processors.request'', ''django.contrib.auth.context_processors.auth'', ''django.contrib.messages.context_processors.messages'']}}]" [ref=e1107]':
+            - generic [ref=e1108]: "[{'APP_DIRS': True, 'BACKEND': 'django.template.backends.django.DjangoTemplates', 'DIRS': [], 'OPTIONS': {'context_processors': ['django.template.context_processors.debug', 'django.template.context_processors.request', 'django.contrib.auth.context_processors.auth', 'django.contrib.messages.context_processors.messages']}}]"
+        - row "TEST_NON_SERIALIZED_APPS []" [ref=e1109]:
+          - cell "TEST_NON_SERIALIZED_APPS" [ref=e1110]
+          - cell "[]" [ref=e1111]:
+            - generic [ref=e1112]: "[]"
+        - row "TEST_RUNNER 'django.test.runner.DiscoverRunner'" [ref=e1113]:
+          - cell "TEST_RUNNER" [ref=e1114]
+          - cell "'django.test.runner.DiscoverRunner'" [ref=e1115]:
+            - generic [ref=e1116]: "'django.test.runner.DiscoverRunner'"
+        - row "THOUSAND_SEPARATOR ','" [ref=e1117]:
+          - cell "THOUSAND_SEPARATOR" [ref=e1118]
+          - cell "','" [ref=e1119]:
+            - generic [ref=e1120]: "','"
+        - row "TIME_FORMAT 'P'" [ref=e1121]:
+          - cell "TIME_FORMAT" [ref=e1122]
+          - cell "'P'" [ref=e1123]:
+            - generic [ref=e1124]: "'P'"
+        - row "TIME_INPUT_FORMATS ['%H:%M:%S', '%H:%M:%S.%f', '%H:%M']" [ref=e1125]:
+          - cell "TIME_INPUT_FORMATS" [ref=e1126]
+          - cell "['%H:%M:%S', '%H:%M:%S.%f', '%H:%M']" [ref=e1127]:
+            - generic [ref=e1128]: "['%H:%M:%S', '%H:%M:%S.%f', '%H:%M']"
+        - row "TIME_ZONE 'Asia/Kolkata'" [ref=e1129]:
+          - cell "TIME_ZONE" [ref=e1130]
+          - cell "'Asia/Kolkata'" [ref=e1131]:
+            - generic [ref=e1132]: "'Asia/Kolkata'"
+        - row "USE_I18N True" [ref=e1133]:
+          - cell "USE_I18N" [ref=e1134]
+          - cell "True" [ref=e1135]:
+            - generic [ref=e1136]: "True"
+        - row "USE_L10N True" [ref=e1137]:
+          - cell "USE_L10N" [ref=e1138]
+          - cell "True" [ref=e1139]:
+            - generic [ref=e1140]: "True"
+        - row "USE_THOUSAND_SEPARATOR False" [ref=e1141]:
+          - cell "USE_THOUSAND_SEPARATOR" [ref=e1142]
+          - cell "False" [ref=e1143]:
+            - generic [ref=e1144]: "False"
+        - row "USE_TZ True" [ref=e1145]:
+          - cell "USE_TZ" [ref=e1146]
+          - cell "True" [ref=e1147]:
+            - generic [ref=e1148]: "True"
+        - row "USE_X_FORWARDED_HOST False" [ref=e1149]:
+          - cell "USE_X_FORWARDED_HOST" [ref=e1150]
+          - cell "False" [ref=e1151]:
+            - generic [ref=e1152]: "False"
+        - row "USE_X_FORWARDED_PORT False" [ref=e1153]:
+          - cell "USE_X_FORWARDED_PORT" [ref=e1154]
+          - cell "False" [ref=e1155]:
+            - generic [ref=e1156]: "False"
+        - row "WSGI_APPLICATION 'automation_exercise.wsgi.application'" [ref=e1157]:
+          - cell "WSGI_APPLICATION" [ref=e1158]
+          - cell "'automation_exercise.wsgi.application'" [ref=e1159]:
+            - generic [ref=e1160]: "'automation_exercise.wsgi.application'"
+        - row "X_FRAME_OPTIONS 'DENY'" [ref=e1161]:
+          - cell "X_FRAME_OPTIONS" [ref=e1162]
+          - cell "'DENY'" [ref=e1163]:
+            - generic [ref=e1164]: "'DENY'"
+        - row "YEAR_MONTH_FORMAT 'F Y'" [ref=e1165]:
+          - cell "YEAR_MONTH_FORMAT" [ref=e1166]
+          - cell "'F Y'" [ref=e1167]:
+            - generic [ref=e1168]: "'F Y'"
+  - paragraph [ref=e1170]:
+    - text: You’re seeing this error because you have
+    - code [ref=e1171]: DEBUG = True
+    - text: in your Django settings file. Change that to
+    - code [ref=e1172]: "False"
+    - text: ", and Django will display a standard page generated by the handler for this status code."
+```
+
+# Test source
+
+```ts
+  1  | import { BaseShopPage } from './BaseShopPage';
+  2  | import { Locator, Page, expect } from '@playwright/test';
+  3  | 
+  4  | export class ShopHomePage extends BaseShopPage {
+  5  |   readonly signupLoginLink: Locator;
+  6  |   readonly productsLink: Locator;
+  7  |   readonly loggedInAs: Locator;
+  8  |   readonly loggedInBanner: Locator;
+  9  | 
+  10 |   constructor(page: Page) {
+  11 |     super(page);
+  12 | 
+  13 |     this.signupLoginLink = page.getByRole('link', { name: /signup \/ login/i });
+  14 |     this.productsLink = page.getByRole('link', { name: /products/i });
+  15 |     this.loggedInUser = page.locator('.nav.navbar-nav >> text=/Logged in as/');
+  16 |     this.loggedInBanner = page.getByText(/logged in as/i);
+  17 |   }
+  18 | 
+  19 |   async openSignupLogin() {
+  20 |     await this.signupLoginLink.click();
+  21 |   }
+  22 | 
+  23 |   async goToProducts() {
+  24 |     await this.productsLink.click();
+  25 |   }
+  26 | 
+  27 |   async assertLoggedIn(username: string) {
+> 28 |     await expect(this.loggedInAs).toContainText(username);
+     |                                   ^ Error: toContainText can be only used with Locator object, was called with undefined
+  29 |   }
+  30 | }
+```
