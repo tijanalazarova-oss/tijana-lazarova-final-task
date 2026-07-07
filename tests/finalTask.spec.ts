@@ -213,10 +213,11 @@ test('TC-SHOP-006 — API: GET products list', async ({ shopApiClient }) => {
   expect(response.products.length).toBeGreaterThan(0);
 });
 test('TC-SHOP-007 — API: POST /api/searchProduct returns matching results', async ({ request }) => {
+
   await epic('API');
-await feature('Products API');
-await story('Search products');
-await severity(Severity.NORMAL);
+  await feature('Products API');
+  await story('Search products');
+  await severity(Severity.NORMAL);
   const keyword = 'top';
 
   const response = await request.post(
@@ -263,9 +264,9 @@ await severity(Severity.NORMAL);
 
 test('TC-SHOP-008 — API: POST /api/searchProduct with missing parameter returns 400', async ({ request }) => {
   await epic('API');
-await feature('Products API');
-await story('Missing parameter');
-await severity(Severity.MINOR);
+  await feature('Products API');
+  await story('Missing parameter');
+  await severity(Severity.MINOR);
   const response = await request.post(
     'https://automationexercise.com/api/searchProduct',
     {
@@ -289,13 +290,12 @@ await severity(Severity.MINOR);
   
   expect(data.message.toLowerCase()).toContain('search');
 });
-test('TC-SHOP-009 — Subscription: subscribing from footer shows success message', async ({
-  page,
-}) => {
+test('TC-SHOP-009 — Subscription: subscribing from footer shows success message', async ({page,}) => {
+
   await epic('Marketing');
-await feature('Newsletter');
-await story('Footer subscription');
-await severity(Severity.MINOR);
+  await feature('Newsletter');
+  await story('Footer subscription');
+  await severity(Severity.MINOR);
 
   
   await page.goto('https://automationexercise.com');
@@ -323,6 +323,7 @@ await severity(Severity.MINOR);
   await expect(successMessage).toContainText('You have been successfully subscribed!');
 });
 test('TC-SHOP-010 — Auth: redirect logged-in user', async ({ authenticatedShopPage, user }) => {
+
   await epic('Auth');
   await feature('Session');
   await story('Redirect logged-in user');

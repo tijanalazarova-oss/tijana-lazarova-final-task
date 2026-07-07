@@ -10,15 +10,15 @@ export class PaymentPage extends BaseShopPage {
   readonly payButton: Locator;
 
   constructor(page: Page) {
-    super(page);
+  super(page);
 
-    this.nameOnCard = page.locator('input[name="name_on_card"], input[data-qa="name-on-card"]');
+this.nameOnCard = page.locator('input[name="name_on_card"], input[data-qa="name-on-card"]');
 this.cardNumber = page.locator('input[name="card_number"], input[data-qa="card-number"]');
 this.cvc = page.locator('input[name="cvc"], input[data-qa="cvc"]');
 this.expiryMonth = page.locator('input[name="expiry_month"], input[data-qa="expiry-month"]');
 this.expiryYear = page.locator('input[name="expiry_year"], input[data-qa="expiry-year"]');
 this.payButton = page.getByRole('button', { name: /pay and confirm order/i });
-  }
+}
 
  async assertOnPage() {
   await expect(this.page).toHaveURL(/payment/, { timeout: 20000 });
